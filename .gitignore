@@ -1,0 +1,27 @@
+# Visual Studio / MSVC
+.vs/
+*.suo
+*.user
+*.vcxproj.user
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+build/
+*.ilk
+*.pdb
+*.obj
+*.exe
+*.dll
+*.lib
+*.ncb
+*.sbr
+
+# Other temporary files
+*.tlog
+*.log
+
+# Your specific executable if you named it differently
+prime_calculator
+
